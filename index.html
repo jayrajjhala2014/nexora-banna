@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<link rel="icon" type="image/png" href="favicon.png">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="google-site-verification" content="xcaN7lTBuWONiA-0abkaC0EMMSZvYwz1pDA6fHCyhWg" />
+
+<title>NEXORA | Premium Digital Experience</title>
+
+<meta name="description"
+content="Professional Premium Website with Modern UI, Glassmorphism, SEO, Animations, Responsive Design">
+
+<meta name="theme-color" content="#111111">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#090909;
+color:white;
+overflow-x:hidden;
+
+}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#d4af37;
+border-radius:50px;
+}
+
+::-webkit-scrollbar-track{
+background:#111;
+}
+
+/* Cursor */
+
+.cursor{
+
+position:fixed;
+width:20px;
+height:20px;
+border:2px solid gold;
+border-radius:50%;
+pointer-events:none;
+transform:translate(-50%,-50%);
+transition:.08s;
+z-index:99999;
+
+}
+
+/* Navbar */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(18px);
+z-index:999;
+
+}
+
+.logo{
+
+font-size:34px;
+font-weight:800;
+letter-spacing:2px;
+color:#FFD54F;
+
+}
+
+nav ul{
+
+display:flex;
+gap:35px;
+list-style:none;
+
+}
+
+nav ul li a{
+
+color:white;
+text-decoration:none;
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+color:#FFD54F;
+
+}
+
+.menu{
+
+display:none;
+font-size:32px;
+cursor:pointer;
+
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+
+background:
+radial-gradient(circle at top,#4e3d0d 0%,transparent 45%),
+linear-gradient(135deg,#0a0a0a,#151515);
+
+}
+
+.hero-content{
+
+max-width:850px;
+
+}
+
+.hero h1{
+
+font-size:70px;
+font-weight:800;
+line-height:1.1;
+
+}
+
+.hero h1 span{
+
+color:#FFD54F;
+
+}
+
+.hero p{
+
+margin-top:25px;
+font-size:19px;
+line-height:1.9;
+color:#ddd;
+
+}
+
+.buttons{
+
+margin-top:40px;
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:15px 38px;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+transition:.4s;
+
+}
+
+.btn1{
+
+background:#FFD54F;
+color:#111;
+
+}
+
+.btn1:hover{
+
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(255,215,0,.35);
+
+}
+
+.btn2{
+
+border:2px solid #FFD54F;
+color:white;
+
+}
+
+.btn2:hover{
+
+background:#FFD54F;
+color:#111;
+
+}
+
+/* Floating Circles */
+
+.circle{
+
+position:absolute;
+border-radius:50%;
+filter:blur(70px);
+opacity:.35;
+animation:float 8s infinite alternate;
+
+}
+
+.c1{
+
+width:250px;
+height:250px;
+background:#FFD54F;
+top:10%;
+left:8%;
+
+}
+
+.c2{
+
+width:280px;
+height:280px;
+background:#795548;
+bottom:10%;
+right:8%;
+
+}
+
+@keyframes float{
+
+to{
+
+transform:translateY(-60px)
+translateX(30px);
+
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+nav ul{
+
+display:none;
+
+}
+
+.menu{
+
+display:block;
+
+}
+
+.hero h1{
+
+font-size:46px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+}
+
+section{
+
+padding:100px 8%;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<nav>
+
+<div class="logo">
+
+NEXORA
+
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#services">Services</a></li>
+
+<li><a href="#portfolio">Portfolio</a></li>
+
+<li><a href="#pricing">Pricing</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="menu">
+
+☰
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="circle c1"></div>
+
+<div class="circle c2"></div>
+
+<div class="hero-content">
+
+<h1>
+
+Create the Future with
+
+<span>
+
+Premium Design
+
+</span>
+
+</h1>
+
+<p>
+
+A luxury digital experience crafted with modern UI, responsive layouts,
+creative animations, elegant typography and powerful performance.
+
+</p>
+
+<H2>
+
+JAYU BANNA
+
+</H2>
+<div class="buttons">
+
+<a href="#" class="btn btn1">
+
+Get Started
+
+</a>
+
+<a href="#" class="btn btn2">
+
+Learn More
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+<!-- =========================
+ABOUT SECTION
+========================= -->
+
+<section id="about">
+
+<div class="section-title">
+<h2>About Us</h2>
+<p>
+We build beautiful, high-performance digital experiences that combine
+creative design with modern technology. Every project is crafted with
+attention to detail, speed, and user experience.
+</p>
+</div>
+
+<div class="about-grid">
+
+<div class="about-card">
+<h3>Creative Design</h3>
+<p>
+Elegant layouts, premium colours, smooth animations, and intuitive user
+interfaces designed to impress visitors.
+</p>
+</div>
+
+<div class="about-card">
+<h3>Fast Performance</h3>
+<p>
+Optimised code, responsive layouts, and lightweight components for
+excellent loading speed.
+</p>
+</div>
+
+<div class="about-card">
+<h3>Modern Technology</h3>
+<p>
+Built using modern HTML, CSS, and JavaScript with clean structure and
+professional coding standards.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+STATISTICS
+========================= -->
+
+<section class="stats">
+
+<div class="stat">
+<h2 class="counter" data-target="250">0</h2>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="150">0</h2>
+<p>Clients</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="12">0</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="99">0</h2>
+<p>Success %</p>
+</div>
+
+</section>
+
+<!-- =========================
+SERVICES
+========================= -->
+
+<section id="services">
+
+<div class="section-title">
+<h2>Our Services</h2>
+<p>
+Professional digital solutions designed for startups, businesses,
+brands, and creators.
+</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<div class="icon">💻</div>
+<h3>Web Development</h3>
+<p>
+Responsive premium websites with modern UI and excellent performance.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🎨</div>
+<h3>UI / UX Design</h3>
+<p>
+Creative interfaces focused on user engagement and brand identity.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">📈</div>
+<h3>SEO Optimisation</h3>
+<p>
+Improve search engine visibility and website performance.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">⚡</div>
+<h3>Speed Optimisation</h3>
+<p>
+Fast loading pages with efficient and clean code.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🛡️</div>
+<h3>Security</h3>
+<p>
+Modern development practices for better reliability and protection.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🚀</div>
+<h3>Digital Growth</h3>
+<p>
+Helping businesses expand with premium online experiences.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.section-title{
+text-align:center;
+max-width:850px;
+margin:auto auto 70px;
+}
+
+.section-title h2{
+font-size:44px;
+color:#FFD54F;
+margin-bottom:18px;
+}
+
+.section-title p{
+color:#cfcfcf;
+line-height:1.9;
+}
+
+.about-grid,
+.services-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+
+}
+
+.about-card,
+.service-card{
+
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:22px;
+padding:35px;
+transition:.4s;
+
+}
+
+.about-card:hover,
+.service-card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 20px 45px rgba(255,215,79,.15);
+
+}
+
+.about-card h3,
+.service-card h3{
+
+margin-bottom:15px;
+color:#FFD54F;
+
+}
+
+.about-card p,
+.service-card p{
+
+line-height:1.8;
+color:#d8d8d8;
+
+}
+
+.icon{
+
+font-size:46px;
+margin-bottom:18px;
+
+}
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+text-align:center;
+
+}
+
+.stat{
+
+padding:35px;
+background:#121212;
+border-radius:20px;
+
+}
+
+.stat h2{
+
+font-size:52px;
+color:#FFD54F;
+margin-bottom:10px;
+
+}
+
+.stat p{
+
+color:#ddd;
+
+}
+
+</style>
+
+<script>
+
+/* Custom Cursor */
+
+const cursor=document.querySelector(".cursor");
+
+document.addEventListener("mousemove",e=>{
+
+cursor.style.left=e.clientX+"px";
+cursor.style.top=e.clientY+"px";
+
+});
+
+/* Animated Counter */
+
+const counters=document.querySelectorAll(".counter");
+
+counters.forEach(counter=>{
+
+const update=()=>{
+
+const target=+counter.dataset.target;
+const current=+counter.innerText;
+
+const increment=Math.ceil(target/120);
+
+if(current<target){
+
+counter.innerText=current+increment;
+setTimeout(update,20);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+};
+
+update();
+
+});
+
+</script>
+<!-- =========================
+PORTFOLIO
+========================= -->
+
+<section id="portfolio">
+
+<div class="section-title">
+<h2>Featured Projects</h2>
+<p>
+A collection of premium digital experiences crafted with creativity,
+performance, and modern design principles.
+</p>
+</div>
+
+<div class="portfolio-grid">
+
+<div class="project-card">
+<div class="project-image"></div>
+<h3>Corporate Website</h3>
+<p>Luxury business website with premium animations.</p>
+</div>
+
+<div class="project-card">
+<div class="project-image"></div>
+<h3>E-Commerce Store</h3>
+<p>Fast online shopping platform with responsive UI.</p>
+</div>
+
+<div class="project-card">
+<div class="project-image"></div>
+<h3>Creative Portfolio</h3>
+<p>Minimal portfolio for designers and creators.</p>
+</div>
+
+<div class="project-card">
+<div class="project-image"></div>
+<h3>Restaurant Website</h3>
+<p>Elegant food website with online reservation.</p>
+</div>
+
+<div class="project-card">
+<div class="project-image"></div>
+<h3>Travel Landing Page</h3>
+<p>Modern travel booking interface.</p>
+</div>
+
+<div class="project-card">
+<div class="project-image"></div>
+<h3>Luxury Brand</h3>
+<p>Premium product showcase with glassmorphism.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+PRICING
+========================= -->
+
+<section id="pricing">
+
+<div class="section-title">
+<h2>Pricing Plans</h2>
+<p>
+Choose the perfect package for your business.
+</p>
+</div>
+
+<div class="pricing-grid">
+
+<div class="price-card">
+
+<h3>Starter</h3>
+
+<div class="price">
+799 RS
+</div>
+
+<ul>
+<li>Responsive Website</li>
+<li>Modern UI</li>
+<li>Contact Form</li>
+<li>SEO Ready</li>
+<li>1 Month Support</li>
+</ul>
+
+<a href="#" class="btn btn1">
+Choose Plan
+</a>
+
+</div>
+
+<div class="price-card popular">
+
+<div class="badge">
+POPULAR
+</div>
+
+<h3>Professional</h3>
+
+<div class="price">
+1399 RS 
+</div>
+
+<ul>
+<li>Premium Design</li>
+<li>Animations</li>
+<li>SEO Optimised</li>
+<li>Fast Performance</li>
+<li>3 Months Support</li>
+</ul>
+
+<a href="#" class="btn btn1">
+Choose Plan
+</a>
+
+</div>
+
+<div class="price-card">
+
+<h3>Enterprise</h3>
+
+<div class="price">
+2199 RS
+</div>
+
+<ul>
+<li>Everything Included</li>
+<li>Custom Features</li>
+<li>Priority Support</li>
+<li>Performance Optimised</li>
+<li>Unlimited Revisions</li>
+</ul>
+
+<a href="#" class="btn btn1">
+Choose Plan
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+TESTIMONIALS
+========================= -->
+
+<section id="testimonials">
+
+<div class="section-title">
+<h2>Client Reviews</h2>
+
+<p>
+Trusted by businesses across multiple industries.
+</p>
+
+</div>
+
+<div class="testimonial-box">
+
+<p id="reviewText">
+
+"The quality exceeded our expectations. Beautiful design, fast website,
+and outstanding support."
+
+</p>
+
+<h3 id="reviewName">
+
+— Emily Johnson
+
+</h3>
+
+</div>
+
+</section>
+
+<style>
+
+.portfolio-grid,
+.pricing-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+
+}
+
+.project-card,
+.price-card{
+
+background:rgba(255,255,255,.05);
+border-radius:20px;
+overflow:hidden;
+transition:.4s;
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.project-card:hover,
+.price-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(255,215,79,.15);
+
+}
+
+.project-image{
+
+height:220px;
+
+background:linear-gradient(135deg,#FFD54F,#5d4037);
+
+}
+
+.project-card h3,
+.price-card h3{
+
+padding:20px 25px 10px;
+
+color:#FFD54F;
+
+}
+
+.project-card p{
+
+padding:0 25px 25px;
+
+color:#ddd;
+
+}
+
+.price{
+
+font-size:50px;
+
+font-weight:bold;
+
+padding:20px;
+
+color:#FFD54F;
+
+}
+
+.price-card ul{
+
+list-style:none;
+
+padding:0 25px 30px;
+
+}
+
+.price-card li{
+
+padding:10px 0;
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.price-card .btn{
+
+margin:25px;
+
+display:inline-block;
+
+}
+
+.popular{
+
+position:relative;
+
+border:2px solid gold;
+
+}
+
+.badge{
+
+position:absolute;
+
+top:18px;
+
+right:-38px;
+
+background:gold;
+
+color:#111;
+
+padding:8px 40px;
+
+font-size:12px;
+
+font-weight:bold;
+
+transform:rotate(45deg);
+
+}
+
+.testimonial-box{
+
+max-width:850px;
+
+margin:auto;
+
+padding:50px;
+
+text-align:center;
+
+border-radius:20px;
+
+background:rgba(255,255,255,.05);
+
+}
+
+.testimonial-box p{
+
+font-size:22px;
+
+line-height:1.8;
+
+margin-bottom:25px;
+
+}
+
+.testimonial-box h3{
+
+color:#FFD54F;
+
+}
+
+</style>
+
+<script>
+
+const reviews=[
+
+{
+text:"The quality exceeded our expectations. Beautiful design, fast website, and outstanding support.",
+name:"— Emily Johnson"
+},
+
+{
+text:"Professional developers with excellent communication and modern UI design.",
+name:"— Michael Brown"
+},
+
+{
+text:"One of the best premium websites we have ever received.",
+name:"— Sophia Wilson"
+},
+
+{
+text:"Amazing performance, responsive layout, and elegant animations.",
+name:"— Daniel Smith"
+}
+
+];
+
+let reviewIndex=0;
+
+setInterval(()=>{
+
+reviewIndex++;
+
+if(reviewIndex>=reviews.length){
+
+reviewIndex=0;
+
+}
+
+document.getElementById("reviewText").innerText=
+reviews[reviewIndex].text;
+
+document.getElementById("reviewName").innerText=
+reviews[reviewIndex].name;
+
+},4000);
+
+</script>
+<!-- =========================
+CONTACT
+========================= -->
+
+<section id="contact">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+<p>Let's build something amazing together.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+
+<h3>Get in Touch</h3>
+
+<p>Email: hello@nexora.com</p>
+<p>Phone: +91 8946847235 </p>
+<p>Location: BARI Sadri, Rajasthan </p>
+
+<div class="socials">
+
+<a href="#">Instagram</a>
+<br><br> ID - jhala_jayraj_09</br></br>
+<a href="#">YouTube</a>
+<br><br> CHANAL - webdesigner009 </br></br>
+
+</div>
+
+</div>
+
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="text" placeholder="Subject">
+
+<textarea rows="6"
+placeholder="Write your message..."></textarea>
+
+<button type="submit" class="btn btn1">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- =========================
+FAQ
+========================= -->
+
+<section id="faq">
+
+<div class="section-title">
+
+<h2>Frequently Asked Questions</h2>
+
+</div>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<button class="faq-btn">
+
+How long does a website take?
+
+</button>
+
+<div class="faq-content">
+
+<p>
+
+Usually between 1–4 weeks depending on project size.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-btn">
+
+Is the website mobile responsive?
+
+</button>
+
+<div class="faq-content">
+
+<p>
+
+Yes. Every page is optimised for all screen sizes.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-btn">
+
+Do you provide support?
+
+</button>
+
+<div class="faq-content">
+
+<p>
+
+Yes, ongoing support packages are available.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WhatsApp -->
+
+<a class="whatsapp"
+href="https://wa.me/"8946847235">
+
+💬
+
+</a>
+
+<!-- Scroll Top -->
+
+<button id="topBtn">
+
+▲
+
+</button>
+
+<footer>
+
+<h2>
+
+NEXORA
+
+</h2>
+
+<p>
+
+Premium Digital Experience
+
+</p>
+
+<div class="footer-links">
+
+<a href="#">Home</a>
+
+<a href="#">Services</a>
+
+<a href="#">Portfolio</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+<p>
+
+© 2026 All Rights Reserved.
+
+</p>
+
+</footer>
+
+<style>
+
+.contact-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:40px;
+
+}
+
+.contact-card,
+.contact-form{
+
+background:rgba(255,255,255,.05);
+
+padding:35px;
+
+border-radius:20px;
+
+}
+
+.contact-card p{
+
+margin:15px 0;
+
+}
+
+.socials{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:12px;
+
+margin-top:25px;
+
+}
+
+.socials a{
+
+text-decoration:none;
+
+color:#FFD54F;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+width:100%;
+
+padding:16px;
+
+margin-bottom:18px;
+
+background:#1b1b1b;
+
+border:none;
+
+border-radius:10px;
+
+color:#fff;
+
+}
+
+.contact-form button{
+
+border:none;
+
+cursor:pointer;
+
+}
+
+.faq{
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+.faq-item{
+
+margin-bottom:20px;
+
+background:#141414;
+
+border-radius:15px;
+
+overflow:hidden;
+
+}
+
+.faq-btn{
+
+width:100%;
+
+padding:20px;
+
+background:none;
+
+border:none;
+
+color:#fff;
+
+font-size:18px;
+
+cursor:pointer;
+
+text-align:left;
+
+}
+
+.faq-content{
+
+display:none;
+
+padding:20px;
+
+color:#ddd;
+
+}
+
+.whatsapp{
+
+position:fixed;
+
+bottom:90px;
+
+right:30px;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+background:#25D366;
+
+color:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:28px;
+
+text-decoration:none;
+
+z-index:999;
+
+}
+
+#topBtn{
+
+position:fixed;
+
+bottom:20px;
+
+right:30px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#FFD54F;
+
+font-size:20px;
+
+cursor:pointer;
+
+display:none;
+
+}
+
+footer{
+
+padding:70px 8%;
+
+text-align:center;
+
+background:#0d0d0d;
+
+margin-top:80px;
+
+}
+
+footer h2{
+
+color:#FFD54F;
+
+margin-bottom:20px;
+
+}
+
+.footer-links{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin:25px 0;
+
+}
+
+.footer-links a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+</style>
+
+<script>
+
+/* FAQ */
+
+document.querySelectorAll(".faq-btn").forEach(btn=>{
+
+btn.onclick=()=>{
+
+let content=btn.nextElementSibling;
+
+content.style.display=
+
+content.style.display==="block"
+
+?
+
+"none"
+
+:
+
+"block";
+
+}
+
+});
+
+/* Scroll Top */
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=()=>{
+
+topBtn.style.display=
+
+window.scrollY>400
+
+?
+
+"block"
+
+:
+
+"none";
+
+}
+
+topBtn.onclick=()=>{
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+}
+
+/* Contact */
+
+document.querySelector(".contact-form")
+
+.addEventListener("submit",e=>{
+
+e.preventDefault();
+
+alert("Thank you! Your message has been sent.");
+
+});
+
+</script>
+<!-- =========================
+LOADING SCREEN
+========================= -->
+
+<div id="loader">
+    <div class="loader-logo">NEXORA</div>
+</div>
+
+<button id="themeToggle" title="Toggle Theme">🌙</button>
+
+<style>
+
+/* =========================
+LOADER
+========================= */
+
+#loader{
+position:fixed;
+inset:0;
+background:#090909;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:999999;
+transition:opacity .6s ease,visibility .6s ease;
+}
+
+.loader-logo{
+font-size:48px;
+font-weight:800;
+letter-spacing:6px;
+color:#FFD54F;
+animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);opacity:.6;}
+50%{transform:scale(1.08);opacity:1;}
+100%{transform:scale(1);opacity:.6;}
+}
+
+/* =========================
+THEME BUTTON
+========================= */
+
+#themeToggle{
+position:fixed;
+left:25px;
+bottom:25px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#FFD54F;
+cursor:pointer;
+font-size:22px;
+z-index:9999;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+/* Light Mode */
+
+body.light{
+background:#f5f5f5;
+color:#111;
+}
+
+body.light nav{
+background:rgba(255,255,255,.85);
+}
+
+body.light .about-card,
+body.light .service-card,
+body.light .project-card,
+body.light .price-card,
+body.light .contact-card,
+body.light .contact-form,
+body.light .testimonial-box,
+body.light .stat{
+background:#ffffff;
+color:#111;
+}
+
+body.light footer{
+background:#ececec;
+color:#111;
+}
+
+body.light p,
+body.light li{
+color:#444 !important;
+}
+
+.reveal{
+opacity:0;
+transform:translateY(70px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+<script>
+
+/* =========================
+LOADER
+========================= */
+
+window.addEventListener("load",()=>{
+
+setTimeout(()=>{
+
+loader.style.opacity="0";
+loader.style.visibility="hidden";
+
+},900);
+
+});
+
+/* =========================
+SCROLL REVEAL
+========================= */
+
+const revealElements=document.querySelectorAll("section");
+
+revealElements.forEach(el=>{
+
+el.classList.add("reveal");
+
+});
+
+function reveal(){
+
+revealElements.forEach(el=>{
+
+const top=el.getBoundingClientRect().top;
+
+if(top<window.innerHeight-120){
+
+el.classList.add("active");
+
+}
+
+});
+
+}
+
+window.addEventListener("scroll",reveal);
+
+reveal();
+
+/* =========================
+THEME
+========================= */
+
+const toggle=document.getElementById("themeToggle");
+
+toggle.onclick=()=>{
+
+document.body.classList.toggle("light");
+
+toggle.innerHTML=
+
+document.body.classList.contains("light")
+
+?
+
+"☀️"
+
+:
+
+"🌙";
+
+};
+
+/* =========================
+PARTICLES
+========================= */
+
+for(let i=0;i<25;i++){
+
+let dot=document.createElement("div");
+
+dot.style.position="fixed";
+dot.style.width="5px";
+dot.style.height="5px";
+dot.style.borderRadius="50%";
+dot.style.background="rgba(255,215,79,.5)";
+dot.style.left=Math.random()*100+"vw";
+dot.style.top=Math.random()*100+"vh";
+dot.style.pointerEvents="none";
+dot.style.zIndex="0";
+dot.style.animation=
+`float${i} ${8+Math.random()*8}s linear infinite`;
+
+document.body.appendChild(dot);
+
+let style=document.createElement("style");
+
+style.innerHTML=`
+@keyframes float${i}{
+0%{
+transform:translateY(0px);
+opacity:.3;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(-140px);
+opacity:0;
+}
+}
+`;
+
+document.head.appendChild(style);
+
+}
+
+/* =========================
+CURRENT YEAR
+========================= */
+
+document.querySelectorAll("footer p").forEach(p=>{
+
+if(p.innerHTML.includes("©")){
+
+p.innerHTML=`© ${new Date().getFullYear()} NEXORA. All Rights Reserved.`;
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
